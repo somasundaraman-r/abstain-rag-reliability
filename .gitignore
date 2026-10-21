@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated Python packaging files
+build/
+dist/
+*.egg-info/
+
+# Keep experiment results tracked intentionally.
+# Do not ignore results/ or its CSV, JSON, and PNG files.

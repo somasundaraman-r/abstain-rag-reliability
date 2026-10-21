@@ -1,0 +1,42 @@
+[
+  {
+    "id": "D1",
+    "title": "What Retrieval-Augmented Generation Does",
+    "text": "Retrieval-augmented generation (RAG) retrieves relevant passages from an external collection and supplies them as context to a language model. The model can use this context to answer questions grounded in the retrieved material. Retrieval quality and evidence quality both affect the final answer."
+  },
+  {
+    "id": "D2",
+    "title": "Lexical Retrieval with TF-IDF",
+    "text": "TF-IDF represents documents using term frequency and inverse document frequency. Cosine similarity can rank documents by how closely their term-weighted vectors match a query. TF-IDF is a useful lexical baseline, but it may miss relevant passages when the query uses different words from the document."
+  },
+  {
+    "id": "D3",
+    "title": "BM25 Ranking",
+    "text": "BM25 is a term-based information retrieval ranking function. It considers query-term frequency in a document, how common each term is across the collection, and document length. Its parameters commonly include k1 and b. BM25 is a ranking method, not a guarantee that a retrieved passage supports an answer."
+  },
+  {
+    "id": "D4",
+    "title": "Hybrid Retrieval",
+    "text": "Hybrid retrieval combines results from multiple retrieval methods, such as TF-IDF and BM25. Reciprocal Rank Fusion combines rankings by assigning each result a contribution based on its rank. Hybrid retrieval can improve robustness, but its benefit should be measured on a suitable benchmark rather than assumed."
+  },
+  {
+    "id": "D5",
+    "title": "Abstention and Selective Prediction",
+    "text": "An abstaining question-answering system can decline to answer when the available evidence is insufficient. Selective prediction evaluates the trade-off between answering more questions and maintaining answer quality. Coverage is the fraction of questions answered, while selective accuracy measures correctness among answered questions."
+  },
+  {
+    "id": "D6",
+    "title": "Evaluating Retrieval Systems",
+    "text": "Recall at k measures whether relevant documents appear among the top k retrieved results. Mean reciprocal rank rewards systems that place the first relevant result near the top. Evaluation should use labelled questions and relevant document identifiers. Results on a small benchmark may not generalize to other domains."
+  },
+  {
+    "id": "D7",
+    "title": "Similarity Scores and Evidence",
+    "text": "A retrieval similarity or ranking score indicates how a method ranks a document for a query. It does not establish that the document entails a proposed answer. A system should distinguish retrieval confidence from verified factual support and should evaluate unsupported answers separately."
+  },
+  {
+    "id": "D8",
+    "title": "Limitations of Small Benchmarks",
+    "text": "A small hand-written benchmark is useful for debugging and demonstrating an evaluation pipeline. It can contain sampling bias and may not represent real user questions. Strong claims require larger, diverse test sets, transparent methods, and reproducible experiments."
+  }
+]

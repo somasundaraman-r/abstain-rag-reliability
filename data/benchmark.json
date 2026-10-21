@@ -1,0 +1,256 @@
+
+[
+  {
+    "id": "Q1",
+    "question": "What does RAG provide to a language model?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D1"],
+    "expected_keywords": ["context", "passages"]
+  },
+  {
+    "id": "Q2",
+    "question": "Which ranking method uses term frequency and inverse document frequency?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D2"],
+    "expected_keywords": ["TF-IDF", "cosine"]
+  },
+  {
+    "id": "Q3",
+    "question": "Which BM25 parameters are commonly used?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D3"],
+    "expected_keywords": ["k1", "b"]
+  },
+  {
+    "id": "Q4",
+    "question": "How does Reciprocal Rank Fusion combine retrieval results?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D4"],
+    "expected_keywords": ["rank", "contribution"]
+  },
+  {
+    "id": "Q5",
+    "question": "What is coverage in selective prediction?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D5"],
+    "expected_keywords": ["fraction", "answered"]
+  },
+  {
+    "id": "Q6",
+    "question": "What does Recall at k measure?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D6"],
+    "expected_keywords": ["relevant", "retrieved"]
+  },
+  {
+    "id": "Q7",
+    "question": "Does a high retrieval score prove that a passage supports an answer?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D7"],
+    "expected_keywords": ["does not", "evidence"]
+  },
+  {
+    "id": "Q8",
+    "question": "Why might results from a small benchmark fail to generalize?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D8"],
+    "expected_keywords": ["bias", "diverse"]
+  },
+  {
+    "id": "Q9",
+    "question": "What exact accuracy will this system achieve on a future hospital dataset?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q10",
+    "question": "What is the universally optimal BM25 parameter k1 for every dataset?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+  "id": "Q11",
+  "question": "What exact average response latency did this system achieve on a 10000-question production benchmark?",
+  "type": "unanswerable",
+  "relevant_doc_ids": [],
+  "expected_keywords": []
+  },
+  {
+    "id": "Q12",
+    "question": "Tell me about retrieval evaluation.",
+    "type": "ambiguous",
+    "relevant_doc_ids": ["D2", "D3", "D6", "D8"],
+    "expected_keywords": ["retrieval", "evaluation"]
+  },
+{
+  "id": "Q13",
+  "question": "How can a question-answering system use external documents to ground a language model's response?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D1"],
+  "expected_keywords": ["documents", "language model"]
+},
+{
+  "id": "Q14",
+  "question": "Why might a passage containing the right keywords still fail to justify a generated answer?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D7"],
+  "expected_keywords": ["evidence", "support"]
+},
+{
+  "id": "Q15",
+  "question": "What trade-off occurs when a predictive system answers fewer questions to improve the reliability of its answers?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D5"],
+  "expected_keywords": ["coverage", "accuracy"]
+},
+{
+  "id": "Q16",
+  "question": "How can we assess whether useful documents appear near the beginning of a search ranking?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D6"],
+  "expected_keywords": ["Recall", "ranking"]
+},
+{
+  "id": "Q17",
+  "question": "How can rankings from multiple search techniques be combined into a single ordered list?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D4"],
+  "expected_keywords": ["rank", "fusion"]
+},
+{
+  "id": "Q18",
+  "question": "Which universal setting guarantees the best retrieval performance across all possible datasets?",
+  "type": "unanswerable",
+  "relevant_doc_ids": [],
+  "expected_keywords": []
+},
+{
+  "id": "Q19",
+  "question": "What exact error rate will the system achieve after deployment at a hospital next year?",
+  "type": "unanswerable",
+  "relevant_doc_ids": [],
+  "expected_keywords": []
+},
+{
+  "id": "Q20",
+  "question": "What experimental evidence is needed before results from a small benchmark can be generalized to other settings?",
+  "type": "answerable",
+  "relevant_doc_ids": ["D8"],
+  "expected_keywords": ["benchmark", "generalize"]
+},
+
+  {
+    "id": "Q21",
+    "question": "How does a language model obtain outside information to help answer a user's question?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D1"],
+    "expected_keywords": ["external", "context", "passages"]
+  },
+  {
+    "id": "Q22",
+    "question": "Why can a term-based search method overlook a useful passage even when it is relevant to the query?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D2"],
+    "expected_keywords": ["different words", "TF-IDF"]
+  },
+  {
+    "id": "Q23",
+    "question": "Besides matching query terms, what document characteristic does BM25 take into account?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D3"],
+    "expected_keywords": ["document length"]
+  },
+  {
+    "id": "Q24",
+    "question": "In Reciprocal Rank Fusion, what determines the contribution of a result from a retrieval ranking?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D4"],
+    "expected_keywords": ["rank", "contribution"]
+  },
+  {
+    "id": "Q25",
+    "question": "If a system answers only a subset of incoming questions, what metric describes the proportion it answers?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D5"],
+    "expected_keywords": ["coverage", "fraction"]
+  },
+  {
+    "id": "Q26",
+    "question": "Which retrieval metric rewards placing the first relevant document near the top of the ranking?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D6"],
+    "expected_keywords": ["mean reciprocal rank", "first relevant"]
+  },
+  {
+    "id": "Q27",
+    "question": "Can a high document-ranking score alone establish that the document logically supports a proposed answer?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D7"],
+    "expected_keywords": ["does not", "evidence"]
+  },
+  {
+    "id": "Q28",
+    "question": "Why is success on a small hand-created question set insufficient evidence of performance in a different domain?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D8"],
+    "expected_keywords": ["sampling bias", "diverse test sets"]
+  },
+  {
+    "id": "Q29",
+    "question": "Does combining TF-IDF and BM25 necessarily improve retrieval quality on every benchmark?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D4"],
+    "expected_keywords": ["measured", "rather than assumed"]
+  },
+  {
+    "id": "Q30",
+    "question": "How can retrieval evaluation measure whether relevant documents occur within the first few results?",
+    "type": "answerable",
+    "relevant_doc_ids": ["D6"],
+    "expected_keywords": ["Recall at k", "relevant documents"]
+  },
+  {
+    "id": "Q31",
+    "question": "What exact values of k1 and b were selected as optimal for every dataset in the experiments?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q32",
+    "question": "What numerical accuracy will this retrieval system achieve on an unseen hospital dataset next year?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q33",
+    "question": "What was the measured production latency at the 99th percentile under a load of 10000 simultaneous requests?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q34",
+    "question": "Which exact numerical threshold guarantees zero unsupported answers across all possible user questions?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q35",
+    "question": "How many percentage points did hybrid retrieval improve Recall at 3 over BM25 on a large external benchmark?",
+    "type": "unanswerable",
+    "relevant_doc_ids": [],
+    "expected_keywords": []
+  },
+  {
+    "id": "Q36",
+    "question": "Explain how to evaluate a question-answering system.",
+    "type": "ambiguous",
+    "relevant_doc_ids": ["D5", "D6", "D7", "D8"],
+    "expected_keywords": ["evaluation", "coverage", "evidence"]
+  }
+]

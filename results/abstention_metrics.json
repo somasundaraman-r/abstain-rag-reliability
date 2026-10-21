@@ -1,0 +1,1144 @@
+{
+  "benchmark_question_counts": {
+    "answerable": 24,
+    "unanswerable": 10,
+    "ambiguous": 2
+  },
+  "evaluated_binary_questions": 34,
+  "excluded_ambiguous_questions": 2,
+  "correctness_definition": "For answerable questions, an answer is counted as correct only if the top retrieved document is labelled relevant. For unanswerable questions, abstention is counted as correct. This is a retrieval-relevance proxy, not semantic answer verification or factuality measurement.",
+  "outcome_definitions": {
+    "correct_answer": "An answerable question was answered and its top retrieved document was labelled relevant.",
+    "false_acceptance": "The system answered an unanswerable question or answered an answerable question with a top document not labelled relevant.",
+    "correct_abstention": "The system abstained on an unanswerable question.",
+    "false_abstention": "The system abstained even though its top retrieved document was labelled relevant.",
+    "retrieval_failure_abstained": "The system abstained and its top retrieved document was not labelled relevant."
+  },
+  "score_limitation": "Evidence coverage is lexical overlap, not a calibrated probability of correctness or proof of entailment.",
+  "summary": [
+    {
+      "method": "bm25",
+      "threshold": 0.0,
+      "evaluated_questions": 34,
+      "answered": 26,
+      "abstained": 8,
+      "coverage": 0.7647058823529411,
+      "selective_accuracy": 0.6538461538461539,
+      "selective_risk": 0.34615384615384615
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "evaluated_questions": 34,
+      "answered": 25,
+      "abstained": 9,
+      "coverage": 0.7352941176470589,
+      "selective_accuracy": 0.64,
+      "selective_risk": 0.36
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "evaluated_questions": 34,
+      "answered": 21,
+      "abstained": 13,
+      "coverage": 0.6176470588235294,
+      "selective_accuracy": 0.7619047619047619,
+      "selective_risk": 0.23809523809523814
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "evaluated_questions": 34,
+      "answered": 16,
+      "abstained": 18,
+      "coverage": 0.47058823529411764,
+      "selective_accuracy": 0.8125,
+      "selective_risk": 0.1875
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "evaluated_questions": 34,
+      "answered": 13,
+      "abstained": 21,
+      "coverage": 0.38235294117647056,
+      "selective_accuracy": 0.8461538461538461,
+      "selective_risk": 0.15384615384615385
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "evaluated_questions": 34,
+      "answered": 12,
+      "abstained": 22,
+      "coverage": 0.35294117647058826,
+      "selective_accuracy": 0.8333333333333334,
+      "selective_risk": 0.16666666666666663
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "evaluated_questions": 34,
+      "answered": 9,
+      "abstained": 25,
+      "coverage": 0.2647058823529412,
+      "selective_accuracy": 0.8888888888888888,
+      "selective_risk": 0.11111111111111116
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.75,
+      "evaluated_questions": 34,
+      "answered": 5,
+      "abstained": 29,
+      "coverage": 0.14705882352941177,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.9,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "bm25",
+      "threshold": 1.0,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.0,
+      "evaluated_questions": 34,
+      "answered": 26,
+      "abstained": 8,
+      "coverage": 0.7647058823529411,
+      "selective_accuracy": 0.6538461538461539,
+      "selective_risk": 0.34615384615384615
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "evaluated_questions": 34,
+      "answered": 24,
+      "abstained": 10,
+      "coverage": 0.7058823529411765,
+      "selective_accuracy": 0.6666666666666666,
+      "selective_risk": 0.33333333333333337
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "evaluated_questions": 34,
+      "answered": 21,
+      "abstained": 13,
+      "coverage": 0.6176470588235294,
+      "selective_accuracy": 0.7619047619047619,
+      "selective_risk": 0.23809523809523814
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "evaluated_questions": 34,
+      "answered": 16,
+      "abstained": 18,
+      "coverage": 0.47058823529411764,
+      "selective_accuracy": 0.8125,
+      "selective_risk": 0.1875
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "evaluated_questions": 34,
+      "answered": 13,
+      "abstained": 21,
+      "coverage": 0.38235294117647056,
+      "selective_accuracy": 0.8461538461538461,
+      "selective_risk": 0.15384615384615385
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "evaluated_questions": 34,
+      "answered": 12,
+      "abstained": 22,
+      "coverage": 0.35294117647058826,
+      "selective_accuracy": 0.8333333333333334,
+      "selective_risk": 0.16666666666666663
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "evaluated_questions": 34,
+      "answered": 9,
+      "abstained": 25,
+      "coverage": 0.2647058823529412,
+      "selective_accuracy": 0.8888888888888888,
+      "selective_risk": 0.11111111111111116
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.75,
+      "evaluated_questions": 34,
+      "answered": 5,
+      "abstained": 29,
+      "coverage": 0.14705882352941177,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.9,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "hybrid",
+      "threshold": 1.0,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.0,
+      "evaluated_questions": 34,
+      "answered": 27,
+      "abstained": 7,
+      "coverage": 0.7941176470588235,
+      "selective_accuracy": 0.6666666666666666,
+      "selective_risk": 0.33333333333333337
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "evaluated_questions": 34,
+      "answered": 25,
+      "abstained": 9,
+      "coverage": 0.7352941176470589,
+      "selective_accuracy": 0.68,
+      "selective_risk": 0.31999999999999995
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "evaluated_questions": 34,
+      "answered": 21,
+      "abstained": 13,
+      "coverage": 0.6176470588235294,
+      "selective_accuracy": 0.7619047619047619,
+      "selective_risk": 0.23809523809523814
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "evaluated_questions": 34,
+      "answered": 16,
+      "abstained": 18,
+      "coverage": 0.47058823529411764,
+      "selective_accuracy": 0.8125,
+      "selective_risk": 0.1875
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "evaluated_questions": 34,
+      "answered": 13,
+      "abstained": 21,
+      "coverage": 0.38235294117647056,
+      "selective_accuracy": 0.8461538461538461,
+      "selective_risk": 0.15384615384615385
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "evaluated_questions": 34,
+      "answered": 12,
+      "abstained": 22,
+      "coverage": 0.35294117647058826,
+      "selective_accuracy": 0.8333333333333334,
+      "selective_risk": 0.16666666666666663
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "evaluated_questions": 34,
+      "answered": 9,
+      "abstained": 25,
+      "coverage": 0.2647058823529412,
+      "selective_accuracy": 0.8888888888888888,
+      "selective_risk": 0.11111111111111116
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.75,
+      "evaluated_questions": 34,
+      "answered": 5,
+      "abstained": 29,
+      "coverage": 0.14705882352941177,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.9,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    },
+    {
+      "method": "tfidf",
+      "threshold": 1.0,
+      "evaluated_questions": 34,
+      "answered": 1,
+      "abstained": 33,
+      "coverage": 0.029411764705882353,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0
+    }
+  ],
+  "outcome_summary": [
+    {
+      "method": "bm25",
+      "threshold": 0.0,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.0,
+      "outcome": "correct_answer",
+      "count": 17
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.0,
+      "outcome": "false_acceptance",
+      "count": 9
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.0,
+      "outcome": "retrieval_failure_abstained",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "outcome": "correct_answer",
+      "count": 16
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "outcome": "false_abstention",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "outcome": "false_acceptance",
+      "count": 9
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.15,
+      "outcome": "retrieval_failure_abstained",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "outcome": "correct_abstention",
+      "count": 9
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "outcome": "correct_answer",
+      "count": 16
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "outcome": "false_abstention",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "outcome": "false_acceptance",
+      "count": 5
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.25,
+      "outcome": "retrieval_failure_abstained",
+      "count": 3
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "outcome": "correct_answer",
+      "count": 13
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "outcome": "false_abstention",
+      "count": 4
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "outcome": "false_acceptance",
+      "count": 3
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.35,
+      "outcome": "retrieval_failure_abstained",
+      "count": 4
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "outcome": "correct_answer",
+      "count": 11
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "outcome": "false_abstention",
+      "count": 6
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.45,
+      "outcome": "retrieval_failure_abstained",
+      "count": 5
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "outcome": "correct_answer",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "outcome": "false_abstention",
+      "count": 7
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.55,
+      "outcome": "retrieval_failure_abstained",
+      "count": 5
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "outcome": "correct_answer",
+      "count": 8
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "outcome": "false_abstention",
+      "count": 9
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "outcome": "false_acceptance",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.65,
+      "outcome": "retrieval_failure_abstained",
+      "count": 6
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.75,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.75,
+      "outcome": "correct_answer",
+      "count": 5
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.75,
+      "outcome": "false_abstention",
+      "count": 12
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.75,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.9,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.9,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.9,
+      "outcome": "false_abstention",
+      "count": 16
+    },
+    {
+      "method": "bm25",
+      "threshold": 0.9,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "bm25",
+      "threshold": 1.0,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "bm25",
+      "threshold": 1.0,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "bm25",
+      "threshold": 1.0,
+      "outcome": "false_abstention",
+      "count": 16
+    },
+    {
+      "method": "bm25",
+      "threshold": 1.0,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.0,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.0,
+      "outcome": "correct_answer",
+      "count": 17
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.0,
+      "outcome": "false_acceptance",
+      "count": 9
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.0,
+      "outcome": "retrieval_failure_abstained",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "outcome": "correct_answer",
+      "count": 16
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "outcome": "false_abstention",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "outcome": "false_acceptance",
+      "count": 8
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.15,
+      "outcome": "retrieval_failure_abstained",
+      "count": 2
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "outcome": "correct_abstention",
+      "count": 9
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "outcome": "correct_answer",
+      "count": 16
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "outcome": "false_abstention",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "outcome": "false_acceptance",
+      "count": 5
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.25,
+      "outcome": "retrieval_failure_abstained",
+      "count": 3
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "outcome": "correct_answer",
+      "count": 13
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "outcome": "false_abstention",
+      "count": 4
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "outcome": "false_acceptance",
+      "count": 3
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.35,
+      "outcome": "retrieval_failure_abstained",
+      "count": 4
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "outcome": "correct_answer",
+      "count": 11
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "outcome": "false_abstention",
+      "count": 6
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.45,
+      "outcome": "retrieval_failure_abstained",
+      "count": 5
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "outcome": "correct_answer",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "outcome": "false_abstention",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.55,
+      "outcome": "retrieval_failure_abstained",
+      "count": 5
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "outcome": "correct_answer",
+      "count": 8
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "outcome": "false_abstention",
+      "count": 9
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "outcome": "false_acceptance",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.65,
+      "outcome": "retrieval_failure_abstained",
+      "count": 6
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.75,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.75,
+      "outcome": "correct_answer",
+      "count": 5
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.75,
+      "outcome": "false_abstention",
+      "count": 12
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.75,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.9,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.9,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.9,
+      "outcome": "false_abstention",
+      "count": 16
+    },
+    {
+      "method": "hybrid",
+      "threshold": 0.9,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "hybrid",
+      "threshold": 1.0,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "hybrid",
+      "threshold": 1.0,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "hybrid",
+      "threshold": 1.0,
+      "outcome": "false_abstention",
+      "count": 16
+    },
+    {
+      "method": "hybrid",
+      "threshold": 1.0,
+      "outcome": "retrieval_failure_abstained",
+      "count": 7
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.0,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.0,
+      "outcome": "correct_answer",
+      "count": 18
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.0,
+      "outcome": "false_acceptance",
+      "count": 9
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "outcome": "correct_abstention",
+      "count": 7
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "outcome": "correct_answer",
+      "count": 17
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "outcome": "false_abstention",
+      "count": 1
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "outcome": "false_acceptance",
+      "count": 8
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.15,
+      "outcome": "retrieval_failure_abstained",
+      "count": 1
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "outcome": "correct_abstention",
+      "count": 9
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "outcome": "correct_answer",
+      "count": 16
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "outcome": "false_abstention",
+      "count": 2
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "outcome": "false_acceptance",
+      "count": 5
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.25,
+      "outcome": "retrieval_failure_abstained",
+      "count": 2
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "outcome": "correct_answer",
+      "count": 13
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "outcome": "false_abstention",
+      "count": 5
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "outcome": "false_acceptance",
+      "count": 3
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.35,
+      "outcome": "retrieval_failure_abstained",
+      "count": 3
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "outcome": "correct_answer",
+      "count": 11
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "outcome": "false_abstention",
+      "count": 7
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.45,
+      "outcome": "retrieval_failure_abstained",
+      "count": 4
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "outcome": "correct_answer",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "outcome": "false_abstention",
+      "count": 8
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "outcome": "false_acceptance",
+      "count": 2
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.55,
+      "outcome": "retrieval_failure_abstained",
+      "count": 4
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "outcome": "correct_answer",
+      "count": 8
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "outcome": "false_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "outcome": "false_acceptance",
+      "count": 1
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.65,
+      "outcome": "retrieval_failure_abstained",
+      "count": 5
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.75,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.75,
+      "outcome": "correct_answer",
+      "count": 5
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.75,
+      "outcome": "false_abstention",
+      "count": 13
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.75,
+      "outcome": "retrieval_failure_abstained",
+      "count": 6
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.9,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.9,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.9,
+      "outcome": "false_abstention",
+      "count": 17
+    },
+    {
+      "method": "tfidf",
+      "threshold": 0.9,
+      "outcome": "retrieval_failure_abstained",
+      "count": 6
+    },
+    {
+      "method": "tfidf",
+      "threshold": 1.0,
+      "outcome": "correct_abstention",
+      "count": 10
+    },
+    {
+      "method": "tfidf",
+      "threshold": 1.0,
+      "outcome": "correct_answer",
+      "count": 1
+    },
+    {
+      "method": "tfidf",
+      "threshold": 1.0,
+      "outcome": "false_abstention",
+      "count": 17
+    },
+    {
+      "method": "tfidf",
+      "threshold": 1.0,
+      "outcome": "retrieval_failure_abstained",
+      "count": 6
+    }
+  ]
+}
